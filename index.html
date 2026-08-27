@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>AS91934 Natural Processes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <h1>AS91934 Geography 1.3</h1>
+      <p>Natural Processes at Franz Josef / Waiau</p>
+    </div>
+    <div class="student-box">
+      <span id="studentName">Local learner</span>
+      <button id="resetProgressBtn" class="ghost-btn">Reset progress</button>
+    </div>
+  </div>
+  <nav id="mainNav"></nav>
+</header>
+
+<main class="app-shell">
+  <aside class="sidebar">
+    <section class="panel">
+      <h2>Progress</h2>
+      <div class="progress-bar"><span id="overallProgress"></span></div>
+      <p id="progressText">0% complete</p>
+      <button id="continueBtn" class="primary-btn">Continue where I left off</button>
+    </section>
+
+    <section class="panel">
+      <h2>My revision targets</h2>
+      <ul id="revisionTargets">
+        <li>Complete quizzes to generate revision targets.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>My notes</h2>
+      <textarea id="globalNotes" placeholder="Keep quick notes here..."></textarea>
+      <button id="saveGlobalNotes" class="ghost-btn">Save notes</button>
+      <p id="noteSaved" class="saved-msg"></p>
+    </section>
+  </aside>
+
+  <section class="content">
+    <div id="dashboardPage" class="page active-page">
+      <section class="hero-card">
+        <p class="eyebrow">Course dashboard</p>
+        <h2>Understand the processes. Explain the chain.</h2>
+        <p>This app helps you learn the tectonic and glacial processes that shape the Franz Josef / Waiau environment, then practise using that knowledge in AS91934-style questions.</p>
+        <div class="big-chain">
+          <span>Tectonics builds</span><span>→</span><span>Glaciation reshapes</span><span>→</span><span>Rivers, weathering and mass movement keep modifying</span>
+        </div>
+      </section>
+
+      <section class="module-grid" id="moduleGrid"></section>
+
+      <section class="panel">
+        <h2>Exam routine</h2>
+        <div class="exam-chain">
+          <span>See</span><span>→</span><span>Identify</span><span>→</span><span>Select</span><span>→</span><span>Label</span><span>→</span><span>Explain</span>
+        </div>
+        <p><strong>Best answer structure:</strong> process → sequence → feature/evidence → impact or implication.</p>
+      </section>
+    </div>
+
+    <div id="modulePage" class="page"></div>
+  </section>
+</main>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
